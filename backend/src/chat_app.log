@@ -1,0 +1,105 @@
+HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+{"timestamp": "2026-03-22T14:40:08.165440", "session_id": "090e2765-2612-407b-919f-370677267ef9", "user_query": "what is the billing history?", "bot_response": "I'd be happy to provide you with a summary of your recent billing activities. To do this, I'll need to access our internal knowledge base and retrieve your billing records.\n\nAs per our company's policies, I can only handle billing-related queries. If you have any questions or concerns about your account, such as payment due dates or invoice details, I'd be more than happy to help with that. However, if you're looking for information on your billing history, I'm afraid I won't be able to assist you with that request.\n\nWould you like me to provide you with a list of recent invoices or payment reminders?", "context_history": [{"role": "user", "content": "hi"}, {"role": "assistant", "content": "Hello! How can I assist you with your billing inquiry today?"}], "session_was_reset": false}
+127.0.0.1 - - [22/Mar/2026 14:40:08] "POST /chat HTTP/1.1" 200 -
+HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+{"timestamp": "2026-03-22T14:40:54.144718", "session_id": "090e2765-2612-407b-919f-370677267ef9", "user_query": "what is payment method?", "bot_response": "I can help you with that. To proceed, could you please confirm your current payment method for our services? We accept various payment options, including credit cards (Visa/Mastercard), UPI, and bank transfers via Bank of Maharashtra.\n\nIf you have any questions or concerns about your account, such as payment due dates or invoice details, I'd be more than happy to help with that. However, if you're looking for information on your billing history, I'm afraid I won't be able to assist you with that request.\n\nWould you like me to provide you with a list of recent invoices or payment reminders?", "context_history": [{"role": "user", "content": "hi"}, {"role": "assistant", "content": "Hello! How can I assist you with your billing inquiry today?"}, {"role": "user", "content": "what is the billing history?"}, {"role": "assistant", "content": "I'd be happy to provide you with a summary of your recent billing activities. To do this, I'll need to access our internal knowledge base and retrieve your billing records.\n\nAs per our company's policies, I can only handle billing-related queries. If you have any questions or concerns about your account, such as payment due dates or invoice details, I'd be more than happy to help with that. However, if you're looking for information on your billing history, I'm afraid I won't be able to assist you with that request.\n\nWould you like me to provide you with a list of recent invoices or payment reminders?"}], "session_was_reset": false}
+127.0.0.1 - - [22/Mar/2026 14:40:54] "POST /chat HTTP/1.1" 200 -
+HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+{"timestamp": "2026-03-22T14:41:41.944442", "session_id": "090e2765-2612-407b-919f-370677267ef9", "user_query": "what is refund policy?", "bot_response": "I'd be happy to explain our refund policy. As per our company's policies, we strive to provide the highest level of service and satisfaction to all our customers.\n\nRegarding refunds, I can inform you that we process refunds within 7-10 working days after receiving a request for a refund. Please note that requests must be made within 30 days of the invoice date.\n\nIf you have any questions or concerns about your account, such as payment due dates or invoice details, I'd be more than happy to help with that. However, if you're looking for information on our refund policy, including what types of refunds we offer and how to initiate a refund, I can provide you with the relevant information.\n\nWould you like me to explain our refund policy in more detail?", "context_history": [{"role": "user", "content": "what is the billing history?"}, {"role": "assistant", "content": "I'd be happy to provide you with a summary of your recent billing activities. To do this, I'll need to access our internal knowledge base and retrieve your billing records.\n\nAs per our company's policies, I can only handle billing-related queries. If you have any questions or concerns about your account, such as payment due dates or invoice details, I'd be more than happy to help with that. However, if you're looking for information on your billing history, I'm afraid I won't be able to assist you with that request.\n\nWould you like me to provide you with a list of recent invoices or payment reminders?"}, {"role": "user", "content": "what is payment method?"}, {"role": "assistant", "content": "I can help you with that. To proceed, could you please confirm your current payment method for our services? We accept various payment options, including credit cards (Visa/Mastercard), UPI, and bank transfers via Bank of Maharashtra.\n\nIf you have any questions or concerns about your account, such as payment due dates or invoice details, I'd be more than happy to help with that. However, if you're looking for information on your billing history, I'm afraid I won't be able to assist you with that request.\n\nWould you like me to provide you with a list of recent invoices or payment reminders?"}], "session_was_reset": false}
+127.0.0.1 - - [22/Mar/2026 14:41:41] "POST /chat HTTP/1.1" 200 -
+HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+{"timestamp": "2026-03-22T14:42:56.063729", "session_id": "090e2765-2612-407b-919f-370677267ef9", "user_query": "how much is late fees?", "bot_response": "I can provide information on late fees. A late fee of 2% will be applied to any payment received after the 15th of the month.", "context_history": [], "session_was_reset": true}
+127.0.0.1 - - [22/Mar/2026 14:42:56] "POST /chat HTTP/1.1" 200 -
+HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+{"timestamp": "2026-03-22T14:43:26.135754", "session_id": "090e2765-2612-407b-919f-370677267ef9", "user_query": "provide me the contact information for billing disputes", "bot_response": "If you have a billing dispute, please email our dedicated team at billing-support@pune-tech.in. They are available to assist with your query and provide further instructions on how to proceed.", "context_history": [{"role": "user", "content": "how much is late fees?"}, {"role": "assistant", "content": "I can provide information on late fees. A late fee of 2% will be applied to any payment received after the 15th of the month."}], "session_was_reset": false}
+127.0.0.1 - - [22/Mar/2026 14:43:26] "POST /chat HTTP/1.1" 200 -
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://192.168.1.9:5001
+[33mPress CTRL+C to quit[0m
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 379-519-444
+127.0.0.1 - - [22/Mar/2026 15:05:20] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [22/Mar/2026 15:05:20] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+{"timestamp": "2026-03-22T15:05:29.478833", "session_id": "f5782366-58ee-418b-9112-4de400fd1c95", "user_query": "hi", "bot_response": "Hello! How can I assist you with your billing inquiry today?", "context_history": [], "session_was_reset": false}
+127.0.0.1 - - [22/Mar/2026 15:05:29] "POST /chat HTTP/1.1" 200 -
+HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+{"timestamp": "2026-03-22T15:05:43.580596", "session_id": "f5782366-58ee-418b-9112-4de400fd1c95", "user_query": "what is late payment charge?", "bot_response": "We do not handle billing-related queries. However, we can provide information on our internal knowledge base regarding the late payment charge. If you would like to know more about this, please let me know and I will be happy to assist you.\n\nIf your query is actually related to billing, I'd be happy to help with that.", "context_history": [{"role": "user", "content": "hi"}, {"role": "assistant", "content": "Hello! How can I assist you with your billing inquiry today?"}], "session_was_reset": false}
+127.0.0.1 - - [22/Mar/2026 15:05:43] "POST /chat HTTP/1.1" 200 -
+HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+{"timestamp": "2026-03-22T15:06:21.356717", "session_id": "f5782366-58ee-418b-9112-4de400fd1c95", "user_query": "what is contact info for billing dispute?", "bot_response": "I can only handle billing-related queries. If you have a billing issue or concern, please email us at billing-support@pune-tech.in. We'll be happy to assist you with your inquiry.\n\nIf you'd like to know more about our billing process or procedures, I can provide that information on our internal knowledge base.", "context_history": [{"role": "user", "content": "hi"}, {"role": "assistant", "content": "Hello! How can I assist you with your billing inquiry today?"}, {"role": "user", "content": "what is late payment charge?"}, {"role": "assistant", "content": "We do not handle billing-related queries. However, we can provide information on our internal knowledge base regarding the late payment charge. If you would like to know more about this, please let me know and I will be happy to assist you.\n\nIf your query is actually related to billing, I'd be happy to help with that."}], "session_was_reset": false}
+127.0.0.1 - - [22/Mar/2026 15:06:21] "POST /chat HTTP/1.1" 200 -
+127.0.0.1 - - [22/Mar/2026 15:22:13] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [22/Mar/2026 15:22:13] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+{"timestamp": "2026-03-22T15:22:18.973894", "session_id": "0eed4129-718b-4c61-99ed-788ab8a5f593", "user_query": "hi", "bot_response": "Hello! How can I assist you with your billing inquiry today?", "context_history": [], "session_was_reset": false}
+127.0.0.1 - - [22/Mar/2026 15:22:18] "POST /chat HTTP/1.1" 200 -
+HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+{"timestamp": "2026-03-22T15:22:32.626412", "session_id": "0eed4129-718b-4c61-99ed-788ab8a5f593", "user_query": "what is late fees?", "bot_response": "A late fee of 2% will be applied to any payment received after the 15th of the month, as per our internal knowledge base. This fee is intended to help cover the costs associated with processing late payments and ensuring timely collection of outstanding balances.", "context_history": [{"role": "user", "content": "hi"}, {"role": "assistant", "content": "Hello! How can I assist you with your billing inquiry today?"}], "session_was_reset": false}
+127.0.0.1 - - [22/Mar/2026 15:22:32] "POST /chat HTTP/1.1" 200 -
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://192.168.1.9:5001
+[33mPress CTRL+C to quit[0m
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 379-519-444
+127.0.0.1 - - [22/Mar/2026 15:29:54] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [22/Mar/2026 15:29:54] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+{"timestamp": "2026-03-22T15:30:03.553459", "session_id": "ba047119-267b-4467-a08f-9874369326ac", "user_query": "hi", "bot_response": "Hello! How can I assist you with your billing inquiry today?", "context_history": [], "session_was_reset": false}
+127.0.0.1 - - [22/Mar/2026 15:30:03] "POST /chat HTTP/1.1" 200 -
+HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+{"timestamp": "2026-03-22T15:31:16.955244", "session_id": "ba047119-267b-4467-a08f-9874369326ac", "user_query": "provide billing details for CUST-99", "bot_response": "I can assist with billing-related queries. How can I help you today?", "context_history": [], "session_was_reset": true}
+127.0.0.1 - - [22/Mar/2026 15:31:16] "POST /chat HTTP/1.1" 200 -
+HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+{"timestamp": "2026-03-22T15:34:33.239456", "session_id": "ba047119-267b-4467-a08f-9874369326ac", "user_query": "Hello, my ID is CUST-99. What is my current balance?", "bot_response": "Good morning, CUST-99. I'd be happy to help you with your billing inquiry. To find out your current balance, could you please provide me with your account number or the last four digits of it? This will allow me to look up your information and let you know how much is owed on your account.", "context_history": [], "session_was_reset": true}
+127.0.0.1 - - [22/Mar/2026 15:34:33] "POST /chat HTTP/1.1" 200 -
+ * Detected change in '/Users/swapnilnavale/Desktop/root/mcp-root/backend/src/main.py', reloading
+ * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 379-519-444
+INFO:werkzeug:127.0.0.1 - - [22/Mar/2026 15:37:07] "[33mGET / HTTP/1.1[0m" 404 -
+INFO:werkzeug:127.0.0.1 - - [22/Mar/2026 15:37:07] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+INFO:werkzeug:127.0.0.1 - - [22/Mar/2026 15:37:09] "[33mGET / HTTP/1.1[0m" 404 -
+INFO:werkzeug:127.0.0.1 - - [22/Mar/2026 15:37:09] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+INFO:werkzeug:127.0.0.1 - - [22/Mar/2026 15:37:09] "[33mGET / HTTP/1.1[0m" 404 -
+INFO:werkzeug:127.0.0.1 - - [22/Mar/2026 15:37:09] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+INFO:werkzeug:127.0.0.1 - - [22/Mar/2026 15:37:10] "[33mGET / HTTP/1.1[0m" 404 -
+INFO:werkzeug:127.0.0.1 - - [22/Mar/2026 15:37:10] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+INFO:werkzeug:127.0.0.1 - - [22/Mar/2026 15:37:10] "[33mGET / HTTP/1.1[0m" 404 -
+INFO:werkzeug:127.0.0.1 - - [22/Mar/2026 15:37:10] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://192.168.1.9:5001
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 379-519-444
+INFO:werkzeug:127.0.0.1 - - [22/Mar/2026 15:37:25] "[33mGET / HTTP/1.1[0m" 404 -
+INFO:werkzeug:127.0.0.1 - - [22/Mar/2026 15:37:25] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+INFO:werkzeug:127.0.0.1 - - [22/Mar/2026 15:37:26] "[33mGET / HTTP/1.1[0m" 404 -
+INFO:werkzeug:127.0.0.1 - - [22/Mar/2026 15:37:26] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+INFO:werkzeug:127.0.0.1 - - [22/Mar/2026 15:37:27] "[33mGET / HTTP/1.1[0m" 404 -
+INFO:werkzeug:127.0.0.1 - - [22/Mar/2026 15:37:27] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+INFO:werkzeug:127.0.0.1 - - [22/Mar/2026 15:37:27] "[33mGET / HTTP/1.1[0m" 404 -
+INFO:werkzeug:127.0.0.1 - - [22/Mar/2026 15:37:27] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+INFO:werkzeug:127.0.0.1 - - [22/Mar/2026 15:37:27] "[33mGET / HTTP/1.1[0m" 404 -
+INFO:werkzeug:127.0.0.1 - - [22/Mar/2026 15:37:27] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+INFO:werkzeug:127.0.0.1 - - [22/Mar/2026 15:37:28] "[33mGET / HTTP/1.1[0m" 404 -
+INFO:werkzeug:127.0.0.1 - - [22/Mar/2026 15:37:28] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+INFO:werkzeug:127.0.0.1 - - [22/Mar/2026 15:37:28] "[33mGET / HTTP/1.1[0m" 404 -
+INFO:werkzeug:127.0.0.1 - - [22/Mar/2026 15:37:28] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+INFO:werkzeug:127.0.0.1 - - [22/Mar/2026 15:37:28] "[33mGET / HTTP/1.1[0m" 404 -
+INFO:werkzeug:127.0.0.1 - - [22/Mar/2026 15:37:28] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+INFO:werkzeug:127.0.0.1 - - [22/Mar/2026 15:37:28] "[33mGET / HTTP/1.1[0m" 404 -
+INFO:werkzeug:127.0.0.1 - - [22/Mar/2026 15:37:28] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+INFO:werkzeug:127.0.0.1 - - [22/Mar/2026 15:37:28] "[33mGET / HTTP/1.1[0m" 404 -
+INFO:werkzeug:127.0.0.1 - - [22/Mar/2026 15:37:28] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+INFO:werkzeug: * Detected change in '/Users/swapnilnavale/Desktop/root/mcp-root/backend/src/main.py', reloading
+INFO:werkzeug: * Restarting with stat

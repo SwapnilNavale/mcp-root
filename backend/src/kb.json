@@ -1,0 +1,7 @@
+{
+  "payment_methods": "We accept UPI, Credit Cards (Visa/Mastercard), and Bank Transfers via Bank of Maharashtra.",
+  "refund_policy": "Refunds are processed within 7-10 working days. Requests must be made within 30 days of the invoice date.",
+  "billing_cycle": "Invoices are generated on the 1st of every month and are due by the 10th.",
+  "late_fees": "A late fee of 2% is applied if the payment is received after the 15th of the month.",
+  "contact_info": "For complex billing disputes, email billing-support@pune-tech.in."
+}
